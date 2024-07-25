@@ -5,13 +5,13 @@ Custom themes are installed in the Application Support directory:
 
 Themes are bundled as a zip file containing a `theme.json` file, and optionally an image file, allowing them to be shared and installed via the UI.
 
-When editing the theme.json file on disk, Commet will hot-reload the theme for ease of use.
-
 ```
 My Theme.zip/
 ├─ theme.json
 ├─ some_image.png
 ```
+
+When editing the `theme.json` file on disk, Commet will hot-reload the theme for ease of use.
 
 # JSON
 Themes are defined in a json file. Most fields are optional, but the most important field is `base` which defines the base on which the custom theme will be built.
