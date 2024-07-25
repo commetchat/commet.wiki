@@ -84,11 +84,17 @@ Material provides functionality to generate a color scheme based on a seed color
 }
 ```
 
-##### Dynamic Scheme Variant (docs)[https://api.flutter.dev/flutter/material/DynamicSchemeVariant.html]
+##### Dynamic Scheme Variant options: [docs](https://api.flutter.dev/flutter/material/DynamicSchemeVariant.html)
 - `tonalSpot`
-- `tonalSpot`
-- `tonalSpot`
-- `tonalSpot`
+- `fidelity`
+- `monochrome`
+- `neutral`
+- `vibrant`
+- `expressive`
+- `content`
+- `rainbow`
+- `fruitSalad`
+
 ### Extra Colors
 There are a couple of extra colors that can also be defined:
 - `codeHighlight` - color of `<code>` lines 
